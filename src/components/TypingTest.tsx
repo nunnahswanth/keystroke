@@ -47,7 +47,7 @@ export function TypingTest() {
   useEffect(() => {
     reset(mode);
     try {
-      setBest(JSON.parse(localStorage.getItem("nulo-type-best") ?? "{}"));
+      setBest(JSON.parse(localStorage.getItem("keystroke-best") ?? "{}"));
     } catch {}
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -113,7 +113,7 @@ export function TypingTest() {
       const next = { ...best, [k]: wpm };
       setBest(next);
       try {
-        localStorage.setItem("nulo-type-best", JSON.stringify(next));
+        localStorage.setItem("keystroke-best", JSON.stringify(next));
       } catch {}
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -359,12 +359,12 @@ function Results({
         <Stat label="raw" value={raw} />
         <Stat label={mode.kind === "time" ? "seconds" : "time"} value={`${seconds}s`} />
       </div>
-      <div className="mt-6 nulo-panel p-4">
-        <p className="nulo-label mb-3">Speed over time</p>
+      <div className="mt-6 ui-panel p-4">
+        <p className="ui-label mb-3">Speed over time</p>
         <Chart samples={samples} />
       </div>
       <div className="mt-6 flex gap-2">
-        <button type="button" className="nulo-btn nulo-btn-solid" onClick={onRestart}>
+        <button type="button" className="ui-btn ui-btn-solid" onClick={onRestart}>
           Try again
         </button>
       </div>
@@ -375,7 +375,7 @@ function Results({
 function Stat({ label, value, big, note }: { label: string; value: string | number; big?: boolean; note?: string }) {
   return (
     <div className="bg-bg p-5">
-      <p className="nulo-label">{label}</p>
+      <p className="ui-label">{label}</p>
       <p className={`mt-2 font-mono tabular-nums ${big ? "text-5xl" : "text-3xl"}`}>{value}</p>
       {note && <p className="mt-1 text-[12px] text-muted">{note}</p>}
     </div>

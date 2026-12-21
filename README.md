@@ -1,10 +1,10 @@
-# Nulo Type
+# Keystroke
 
 A minimal typing speed test with live WPM, accuracy and a per-second chart.
 
-Inspired by [Monkeytype](https://monkeytype.com). Written from scratch as part of the Nulo family of small tools.
+Inspired by [Monkeytype](https://monkeytype.com). Written from scratch.
 
-**Live demo:** [nulo-type.vercel.app](https://nulo-type.vercel.app)
+**Live demo:** [keystroke.vercel.app](https://keystroke.vercel.app)
 
 ## Screenshot
 

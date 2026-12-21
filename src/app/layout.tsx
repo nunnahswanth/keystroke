@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { themeScript } from "@/components/nulo/ThemeToggle";
+import { themeScript } from "@/components/ui/ThemeToggle";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nulo Type",
+  title: "Keystroke",
   description: "A minimal typing speed test with live WPM, accuracy and a per-second chart.",
 };
 

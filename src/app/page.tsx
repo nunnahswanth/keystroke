@@ -1,9 +1,9 @@
-import { Shell } from "@/components/nulo/Shell";
+import { Shell } from "@/components/ui/Shell";
 import { TypingTest } from "@/components/TypingTest";
 
 export default function Page() {
   return (
-    <Shell app="Type" repo="nulo-type" tagline="Typing speed test">
+    <Shell app="Keystroke" repo="keystroke" tagline="Typing speed test">
       <TypingTest />
     </Shell>
   );
