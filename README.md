@@ -4,7 +4,7 @@ A minimal typing speed test with live WPM, accuracy and a per-second chart.
 
 Inspired by [Monkeytype](https://monkeytype.com). Written from scratch.
 
-**Live demo:** [keystroke-nulowanth.vercel.app](https://keystroke-nulowanth.vercel.app)
+**Live demo:** [keystroke-nulo.vercel.app](https://keystroke-nulo.vercel.app)
 
 ## Screenshot
 
